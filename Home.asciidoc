@@ -12,5 +12,13 @@
 .. Create Project
 .. Run in Simulator
 .. Build for Device
-. GUI Builder
-.. 
+. Chat App
+.. Login Form
+... Avatar / Photo Capture
+.. Chat Form
+.. Form Navigation
+.. Chat Bubble
+.. Talking to Self
+... Adding Data and Action Listeners to Chat form
+.. Linking to Chat Server
+
