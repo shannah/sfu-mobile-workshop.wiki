@@ -1,0 +1,16 @@
+= SFU Mobile App Development Workshop
+
+== Outline
+
+. Introduction
+.. Codename One
+.. Prerequisites
+. Setting up Environment
+.. Install IDE
+.. Install Codename One Plugin
+. Hello World
+.. Create Project
+.. Run in Simulator
+.. Build for Device
+. GUI Builder
+.. 
