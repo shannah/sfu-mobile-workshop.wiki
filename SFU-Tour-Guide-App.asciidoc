@@ -1,3 +1,16 @@
 In this tutorial we will create an SFU Tourguide app.  This app allows users to navigate destinations at SFU on their mobile device.  The finished result will look like:
 
 image::https://cloud.githubusercontent.com/assets/2677562/8972339/fd7da992-360d-11e5-913c-f649b988d334.png[Home Page]
+
+image::https://cloud.githubusercontent.com/assets/2677562/8972428/13612eae-360f-11e5-81b1-b9ef9e0d279f.png[Food section]
+
+This tutorial will introduce the following key concepts:
+
+. Creating Forms in the GUI Builder
+. Extending themes & Styling Components
+. Importing Multi-Images
+. Creating 9-Piece Borders
+. Form Navigation
+. Binding Events to Components
+. The Multilist Component
+. Testing the Application in the Simulator
