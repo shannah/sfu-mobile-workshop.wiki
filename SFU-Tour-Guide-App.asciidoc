@@ -4,6 +4,8 @@ image::https://cloud.githubusercontent.com/assets/2677562/8972339/fd7da992-360d-
 
 image::https://cloud.githubusercontent.com/assets/2677562/8972428/13612eae-360f-11e5-81b1-b9ef9e0d279f.png[Food section]
 
+== Key Concepts
+
 This tutorial will introduce the following key concepts:
 
 . Creating Forms in the GUI Builder
@@ -14,3 +16,22 @@ This tutorial will introduce the following key concepts:
 . Binding Events to Components
 . The Multilist Component
 . Testing the Application in the Simulator
+
+== Steps
+
+. Create new Project
+. Open `theme.res` file (in "default package") in Resource Editor
+. Create Main Form
+.. Customize Main Form Styles
+... Import background image & Apply
+.. Add Category Buttons
+... Import images for category buttons
+... Style category buttons
+.. Create CategoryForm
+... Add Multilist with sample data
+... Navigation from main form to category form.
+... Populate Multilist (on show form)
+.. Create Details Form
+... Navigation from category form to details form.
+... Populate form on show.
+
