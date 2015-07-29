@@ -12,13 +12,5 @@
 .. Create Project
 .. Run in Simulator
 .. Build for Device
-. Chat App
-.. Login Form
-... Avatar / Photo Capture
-.. Chat Form
-.. Form Navigation
-.. Chat Bubble
-.. Talking to Self
-... Adding Data and Action Listeners to Chat form
-.. Linking to Chat Server
+. link::SFU-Tour-Guide-App[Tour Guide App]
 
