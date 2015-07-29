@@ -12,5 +12,5 @@
 .. Create Project
 .. Run in Simulator
 .. Build for Device
-. link::SFU-Tour-Guide-App[Tour Guide App]
+. SFU-Tour-Guide-App[Tour Guide App]
 
