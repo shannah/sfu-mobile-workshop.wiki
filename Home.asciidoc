@@ -12,5 +12,5 @@
 .. Create Project
 .. Run in Simulator
 .. Build for Device
-. SFU-Tour-Guide-App[Tour Guide App]
+. https://github.com/shannah/sfu-mobile-workshop/wiki/SFU-Tour-Guide-App[Tour Guide App]
 
