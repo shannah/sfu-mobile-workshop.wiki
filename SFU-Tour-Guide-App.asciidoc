@@ -30,10 +30,32 @@ This tutorial will introduce the following key concepts:
 .... Changes to "MainForm" styles:
 ..... Derive from "Form"
 ..... `Background` > Do not derive.  `Type`="IMAGE_SCALE_FILL", `Image` = "aq-pond.jpg"
+.... Set layout of "MainForm" to "BorderLayout"
 .. Add Category Buttons
 ... Import images for category buttons
-... Style category buttons
+.... `Images` > `Add Multi Images`. 
+..... Select all of the icon images (names in format "xxx_ffffff_256.png" and "xxx_cccccc_256.png" in assets dir).
+..... Set width/height to 10%.  Preserve Aspect ratio.  Set "2DH" and "4K" to 0.
+... Add Button to "CENTER" section of MainForm.
+.... `Label` = "Food"
+.... `Name` = "FoodButton"
+.... `UIID` = "CategoryButton"
+.... Style for "CategoryButton"
+..... Derive from "Button"
+..... Background "None"
+..... Foreground color "#ffffff", Background color "666666", Transparency "100"
+..... Padding "15, 15, 15, 15" Pixels
+..... Border (Type=Line, color=cccccc, thickness=2)
+..... Font Standard Font, System, Bold, Medium
+.... `Icon` = "cutlery_ffffff_256.png"
+.... `TextPosition` = "Bottom"
+.... `Pressed Icon` = "cutlery_cccccc_256.png"
+... Enclose Food Button in Container
+.... Container layout = GridLayout(2 rows, 3 columns)
+... Make 4 copies of "Food" button (total of 5)
+.... Change Icon, PressedIcon, Text, and Names of copies appropriate for "Study Spaces", "Parking", "Events", and "Facilities"
 .. Create CategoryForm
+... `GUI Builder` > "Add New GUI Element" > "Blank Form (Name=CategoryForm)"
 ... Add Multilist with sample data
 ... Navigation from main form to category form.
 ... Populate Multilist (on show form)
