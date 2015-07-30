@@ -24,6 +24,12 @@ This tutorial will introduce the following key concepts:
 . Create Main Form
 .. Customize Main Form Styles
 ... Import background image & Apply
+.... `Images` > `Add Multi Images`.  Select "aq-pond.jpg"
+..... Select width & height "100%", set "2HD" and "4K" to "0"
+.... Set "UIID" for form to "MainForm"
+.... Changes to "MainForm" styles:
+..... Derive from "Form"
+..... `Background` > Do not derive.  `Type`="IMAGE_SCALE_FILL", `Image` = "aq-pond.jpg"
 .. Add Category Buttons
 ... Import images for category buttons
 ... Style category buttons
