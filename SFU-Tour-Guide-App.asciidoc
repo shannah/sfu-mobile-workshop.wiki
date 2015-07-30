@@ -61,6 +61,7 @@ This tutorial will introduce the following key concepts:
 .. Create CategoryForm
 ... `GUI Builder` > "Add New GUI Element" > "Blank Form (Name=CategoryForm)"
 ... Add Multilist with sample data
+.... Name="locationsList"
 .... Edit List Items set first item to match data in screenshot below:
 +
 image::https://cloud.githubusercontent.com/assets/2677562/8989771/07093fea-36a3-11e5-9762-6c4161e81276.png[List items for multilist]
@@ -198,5 +199,45 @@ public class StateMachine extends StateMachineBase {
     }
 ----
 .. Create Details Form
+.... "Add New GUI Element" > "DestinationDetailsForm"
+..... Title = "Destination Details"
+..... Layout = "Border Layout"
+.... Add Heading label
+..... Name="DetailsHeading"
+..... UIID="DetailsHeading"
+..... Text="SFU Pub"
+.... Style for DetailsHeading:
+..... Font="BOLD LARGE"
+.... Enclose DetailsHeading in container (Layout=BoxLayoutY)
+.... Add Description SpanLabel
+..... Name="DetailsDescription"
+..... Text="The SFU Pub is located ..... etc..... etc...."
+.... Add Reservation Button
+..... Name="ReservationButton"
+..... Text="Make a Reservation"
 ... Navigation from category form to details form.
+.... Implement ActionEvent for locationsList:
++
+[source,java]
+----
+    @Override
+    protected void onCategoryForm_LocationsListAction(Component c, ActionEvent event) {
+        List l = (List)c;
+        Hashtable selected = (Hashtable)l.getSelectedItem();
+        selectedDestination = (Destination)selected.get("destination");
+                
+        showForm("DestinationDetailsForm", null);
+    }
+----
 ... Populate form on show.
+.... Implement "Before Show" event of DestinationDetailsForm
++
+[source,java]
+----
+    @Override
+    protected void beforeDestinationDetailsForm(Form f) {
+        findDetailsHeading().setText(selectedDestination.name);
+        findDetailsDescription().setText(selectedDestination.longDescription);
+        f.setTitle(selectedDestination.name);
+    }
+----
