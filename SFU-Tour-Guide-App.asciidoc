@@ -36,7 +36,7 @@ This tutorial will introduce the following key concepts:
 .... `Images` > `Add Multi Images`. 
 ..... Select all of the icon images (names in format "xxx_ffffff_256.png" and "xxx_cccccc_256.png" in assets dir).
 ..... Set width/height to 10%.  Preserve Aspect ratio.  Set "2DH" and "4K" to 0.
-... Add Button to "CENTER" section of MainForm.
+... Add Button to "SOUTH" section of MainForm.
 .... `Label` = "Food"
 .... `Name` = "FoodButton"
 .... `UIID` = "CategoryButton"
@@ -54,9 +54,16 @@ This tutorial will introduce the following key concepts:
 .... Container layout = GridLayout(2 rows, 3 columns)
 ... Make 4 copies of "Food" button (total of 5)
 .... Change Icon, PressedIcon, Text, and Names of copies appropriate for "Study Spaces", "Parking", "Events", and "Facilities"
+... Add SFU Logo
+.... `Images` > "Add Multi Images" (select sfu-logo.jpg) (50% width / zero for 4K and 2HD)
+.... Add Label to NORTH section of Main form.
+..... Icon = sfu-logo.jpg
 .. Create CategoryForm
 ... `GUI Builder` > "Add New GUI Element" > "Blank Form (Name=CategoryForm)"
 ... Add Multilist with sample data
+.... Edit List Items set first item to match data in screenshot below:
++
+image::https://cloud.githubusercontent.com/assets/2677562/8989771/07093fea-36a3-11e5-9762-6c4161e81276.png[List items for multilist]
 ... Navigation from main form to category form.
 ... Populate Multilist (on show form)
 .. Create Details Form
