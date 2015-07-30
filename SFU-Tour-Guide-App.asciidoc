@@ -4,6 +4,10 @@ image::https://cloud.githubusercontent.com/assets/2677562/8972339/fd7da992-360d-
 
 image::https://cloud.githubusercontent.com/assets/2677562/8972428/13612eae-360f-11e5-81b1-b9ef9e0d279f.png[Food section]
 
+== Download Full Source
+
+You can download the full source from https://github.com/shannah/sfu-mobile-workshop[here].
+
 == Key Concepts
 
 This tutorial will introduce the following key concepts:
