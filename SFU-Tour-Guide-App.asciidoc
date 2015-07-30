@@ -35,6 +35,8 @@ This tutorial will introduce the following key concepts:
 ..... Derive from "Form"
 ..... `Background` > Do not derive.  `Type`="IMAGE_SCALE_FILL", `Image` = "aq-pond.jpg"
 .... Set layout of "MainForm" to "BorderLayout"
+.... Set titleUIID to "TitleHidden"
+.... Set titleAreaUIID to "TitleAreaHidden"
 .. Add Category Buttons
 ... Import images for category buttons
 .... `Images` > `Add Multi Images`. 
